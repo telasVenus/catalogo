@@ -26,14 +26,14 @@ export default function HeroSection() {
     <section className={styles.hero}>
       <div className={styles.heroContainer}>
         <div className={styles.heroContent}>
-          <picture>
+          {/* <picture>
             <source media="(max-width: 600px)" srcSet={blackFridayMobile}/>
             <img 
               className={styles.blackImage}
               src={blackFridayDesktop}
               alt="Promoção de Black Friday"
             />
-          </picture>
+          </picture> */}
           <img
             className={styles.iconeTelasVenus}
             src="./faviconBranco.svg"

@@ -1,7 +1,7 @@
 .hero {
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
   color: white;
-  min-height: 50rem;
+  min-height: 35rem;
   display: flex;
   align-items: center;
   position: relative;
